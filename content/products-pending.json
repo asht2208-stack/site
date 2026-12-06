@@ -1,16 +1,15 @@
 {
   "current": {
-    "suggested_name": "Slide-Out Under-Desk Add-On Storage Drawer",
+    "suggested_name": "Clamp-On Desk Pegboard Organizer Panel",
     "category": "storage",
-    "why_it_fits": "Adds concealed storage for pens, remotes, and small accessories to compact or minimalist desks that lack built-in drawers without eating up legroom.",
-    "estimated_price_range": "$15-$30",
-    "search_hint": "under desk slide out drawer attachment",
+    "why_it_fits": "It utilizes vertical space directly above the work surface without requiring wall drilling, keeping compact desktops completely clear of clutter.",
+    "estimated_price_range": "$30-$60",
+    "search_hint": "clamp on desk pegboard organizer",
     "status": "pending_review",
     "note": "AI-suggested category, NOT a verified product. Find a real matching item on Amazon, confirm its actual price/specs/ASIN, then add it to content/products.json yourself with your affiliate tag.",
-    "suggested_on": "2026-12-05"
+    "suggested_on": "2026-12-06"
   },
   "skipped_names": [
-    "Clamp-on desk cup holder with headphone hanger",
     "Vertical Laptop Stand Desktop Dock",
     "Collapsible No-Assembly Folding Computer Desk",
     "Wall-Mounted Drop-Leaf Floating Folding Desk",
@@ -19,6 +18,7 @@
     "Clamp-On Under-Desk Ergonomic Keyboard Tray",
     "Monitor Light Bar / Screenbar Desk Lamp",
     "Clamp-On Under-Desk Cable Management Tray (No-Drill)",
-    "Slim 3-Tier Rolling Utility Cart with Wheels"
+    "Slim 3-Tier Rolling Utility Cart with Wheels",
+    "Slide-Out Under-Desk Add-On Storage Drawer"
   ]
 }
