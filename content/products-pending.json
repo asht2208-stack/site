@@ -1,16 +1,15 @@
 {
   "current": {
-    "suggested_name": "2-in-1 Clamp-On Desk Cup Holder and Headphone Hanger",
-    "category": "organization",
-    "why_it_fits": "Frees up critical surface space on compact desktops while eliminating the risk of accidental drink spills over electronics.",
-    "estimated_price_range": "$15-$25",
-    "search_hint": "clamp on cup holder headphone hanger",
+    "suggested_name": "Adjustable Vertical Laptop Stand for Desk",
+    "category": "storage",
+    "why_it_fits": "It stores laptops vertically while docked to an external monitor, reclaiming critical surface area on shallow or narrow desks.",
+    "estimated_price_range": "$15-$30",
+    "search_hint": "vertical laptop stand aluminum adjustable",
     "status": "pending_review",
     "note": "AI-suggested category, NOT a verified product. Find a real matching item on Amazon, confirm its actual price/specs/ASIN, then add it to content/products.json yourself with your affiliate tag.",
-    "suggested_on": "2026-12-07"
+    "suggested_on": "2026-12-08"
   },
   "skipped_names": [
-    "Collapsible No-Assembly Folding Computer Desk",
     "Wall-Mounted Drop-Leaf Floating Folding Desk",
     "Armless Wide-Seat Swivel Desk Chair (Criss-Cross Style)",
     "Desktop Monitor Stand Riser with Pull-Out Drawer",
@@ -19,6 +18,7 @@
     "Clamp-On Under-Desk Cable Management Tray (No-Drill)",
     "Slim 3-Tier Rolling Utility Cart with Wheels",
     "Slide-Out Under-Desk Add-On Storage Drawer",
-    "Clamp-On Desk Pegboard Organizer Panel"
+    "Clamp-On Desk Pegboard Organizer Panel",
+    "2-in-1 Clamp-On Desk Cup Holder and Headphone Hanger"
   ]
 }
