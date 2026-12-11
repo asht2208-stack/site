@@ -1,16 +1,15 @@
 {
   "current": {
-    "suggested_name": "No-Assembly Small Folding Computer Desk (31-32 Inch)",
+    "suggested_name": "Wall-Mounted Drop-Leaf Folding Floating Desk",
     "category": "desk",
-    "why_it_fits": "Folds completely flat for easy storage under a bed or in a closet, providing a sturdy dedicated workspace that disappears when not in use in multi-purpose rooms.",
-    "estimated_price_range": "$45-$75",
-    "search_hint": "small folding computer desk no assembly 32 inch",
+    "why_it_fits": "Folds completely flat against the wall when not in use, freeing up valuable floor space in tight bedrooms, hallways, or studio apartments.",
+    "estimated_price_range": "$40-$90",
+    "search_hint": "wall mounted drop leaf desk folding",
     "status": "pending_review",
     "note": "AI-suggested category, NOT a verified product. Find a real matching item on Amazon, confirm its actual price/specs/ASIN, then add it to content/products.json yourself with your affiliate tag.",
-    "suggested_on": "2026-12-09"
+    "suggested_on": "2026-12-11"
   },
   "skipped_names": [
-    "Armless Wide-Seat Swivel Desk Chair (Criss-Cross Style)",
     "Desktop Monitor Stand Riser with Pull-Out Drawer",
     "Clamp-On Under-Desk Ergonomic Keyboard Tray",
     "Monitor Light Bar / Screenbar Desk Lamp",
@@ -19,6 +18,7 @@
     "Slide-Out Under-Desk Add-On Storage Drawer",
     "Clamp-On Desk Pegboard Organizer Panel",
     "2-in-1 Clamp-On Desk Cup Holder and Headphone Hanger",
-    "Adjustable Vertical Laptop Stand for Desk"
+    "Adjustable Vertical Laptop Stand for Desk",
+    "No-Assembly Small Folding Computer Desk (31-32 Inch)"
   ]
 }
