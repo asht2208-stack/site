@@ -1,16 +1,15 @@
 {
   "current": {
-    "suggested_name": "Desktop Monitor Riser Stand with Storage Drawer",
-    "category": "storage",
-    "why_it_fits": "Elevates the monitor to ergonomic eye level while reclaiming valuable desktop real estate underneath for stationery, notebooks, and keyboard storage.",
-    "estimated_price_range": "$20-$40",
-    "search_hint": "monitor stand riser with drawer small desk",
+    "suggested_name": "Clamp-On Under-Desk Keyboard Tray (No-Drill)",
+    "category": "desk",
+    "why_it_fits": "Frees up crucial desktop depth on shallow compact desks by positioning the keyboard and mouse underneath without drilling holes.",
+    "estimated_price_range": "$35-$65",
+    "search_hint": "clamp on under desk keyboard tray",
     "status": "pending_review",
     "note": "AI-suggested category, NOT a verified product. Find a real matching item on Amazon, confirm its actual price/specs/ASIN, then add it to content/products.json yourself with your affiliate tag.",
-    "suggested_on": "2026-12-15"
+    "suggested_on": "2026-12-16"
   },
   "skipped_names": [
-    "Monitor Light Bar / Screenbar Desk Lamp",
     "Clamp-On Under-Desk Cable Management Tray (No-Drill)",
     "Slim 3-Tier Rolling Utility Cart with Wheels",
     "Slide-Out Under-Desk Add-On Storage Drawer",
@@ -19,6 +18,7 @@
     "Adjustable Vertical Laptop Stand for Desk",
     "No-Assembly Small Folding Computer Desk (31-32 Inch)",
     "Wall-Mounted Drop-Leaf Folding Floating Desk",
-    "Mid-back mesh office chair with flip-up arms"
+    "Mid-back mesh office chair with flip-up arms",
+    "Desktop Monitor Riser Stand with Storage Drawer"
   ]
 }
