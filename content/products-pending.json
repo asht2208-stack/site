@@ -1,16 +1,15 @@
 {
   "current": {
-    "suggested_name": "Clamp-On Under-Desk Keyboard Tray (No-Drill)",
-    "category": "desk",
-    "why_it_fits": "Frees up crucial desktop depth on shallow compact desks by positioning the keyboard and mouse underneath without drilling holes.",
-    "estimated_price_range": "$35-$65",
-    "search_hint": "clamp on under desk keyboard tray",
+    "suggested_name": "Monitor Light Bar / ScreenBar LED Desk Lamp",
+    "category": "lighting",
+    "why_it_fits": "Mounts directly to the top of your computer screen, providing ample desk lighting without sacrificing any valuable surface space.",
+    "estimated_price_range": "$30-$60",
+    "search_hint": "monitor light bar",
     "status": "pending_review",
     "note": "AI-suggested category, NOT a verified product. Find a real matching item on Amazon, confirm its actual price/specs/ASIN, then add it to content/products.json yourself with your affiliate tag.",
     "suggested_on": "2026-12-16"
   },
   "skipped_names": [
-    "Clamp-On Under-Desk Cable Management Tray (No-Drill)",
     "Slim 3-Tier Rolling Utility Cart with Wheels",
     "Slide-Out Under-Desk Add-On Storage Drawer",
     "Clamp-On Desk Pegboard Organizer Panel",
@@ -19,6 +18,7 @@
     "No-Assembly Small Folding Computer Desk (31-32 Inch)",
     "Wall-Mounted Drop-Leaf Folding Floating Desk",
     "Mid-back mesh office chair with flip-up arms",
-    "Desktop Monitor Riser Stand with Storage Drawer"
+    "Desktop Monitor Riser Stand with Storage Drawer",
+    "Clamp-On Under-Desk Keyboard Tray (No-Drill)"
   ]
 }
